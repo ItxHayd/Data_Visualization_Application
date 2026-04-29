@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="scenePane" prefHeight="332.0" prefWidth="472.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controller">
+
+    <!-- LEFT SIDEBAR -->
+    <left>
+        <VBox prefHeight="336.0" prefWidth="81.0" spacing="10" style="-fx-background-color: #212121;">
+
+            <!-- TOP BUTTONS -->
+            <Region prefHeight="13.0" prefWidth="78.0" />
+            
+            <VBox spacing="15">
+                <Button onAction="#handleHome" prefHeight="22.0" prefWidth="79.0" text="Home" />
+                <Button onAction="#handleCreate" prefHeight="22.0" prefWidth="79.0" text="Create" />
+            </VBox>
+
+            <!-- SPACER -->
+            <Region prefHeight="184.0" prefWidth="78.0" VBox.vgrow="ALWAYS" />
+
+
+            <!-- BOTTOM BUTTONS -->
+            <VBox spacing="10">
+                <Button onAction="#handleUser" prefHeight="22.0" prefWidth="79.0" text="USER" />
+                <Button onAction="#handleExit" prefHeight="22.0" prefWidth="79.0" text="Exit" />
+            </VBox>
+            
+			<Region prefHeight="20.0" prefWidth="78.0" />
+			
+        </VBox>
+    </left>
+
+</BorderPane>
